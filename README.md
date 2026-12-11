@@ -25,16 +25,12 @@ See [INSTALL.txt](INSTALL.txt). No UE4SS or other loaders are needed.
 
 ## Compatibility
 
-- Works on the vanilla game.
-- Works together with BoxerTweaks and the blood mod pack by **dolphszn**: this mod does not replace the boxer blueprint (`Boxer_BP`), so the mods do not overwrite each other.
-- **Not compatible** with mods that replace the boxer animation blueprint (`Boxer_ABP`) — the sweat code lives there. Only one of them can work.
-- If another mod already puts its own overlay material on the body or face, sweat will not appear on that mesh.
+- Works on the vanilla game and together with the blood mod pack.
+- Mods that change boxer animations may conflict with it — only one of them will work.
 
 ## Game updates — important
 
-The mod contains a copy of the boxer animation blueprint from the game version it was built for. After a game update an old version of the mod can bring back old animations or break new ones.
-
-If the game updates and the mod has not been updated yet, **remove the mod** until a new version is out.
+The mod is made for one game version. After a game update, **remove the mod** until a new version is out — an old version can break new animations.
 
 ## Performance
 
