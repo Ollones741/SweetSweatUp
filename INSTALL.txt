@@ -1,0 +1,9 @@
+SweetSweatUp — install
+
+1. Put SweatDrops_P.pak, SweatDrops_P.ucas and SweatDrops_P.utoc into:
+   ...\steamapps\common\GloveUp!\GloveUp\Content\Paks\~mods\
+
+2. No ~mods folder? Create it: open the Paks folder, right-click ->
+   New -> Folder, name it  ~mods  (with the tilde).
+
+Uninstall: delete the three files.
