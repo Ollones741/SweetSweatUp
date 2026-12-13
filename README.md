@@ -1,8 +1,10 @@
-# SweetSweatUp v5.1
+# SweetSweatUp v5.1.1-test-build
 
 Procedural sweat for **GloveUp!** by **doGlarseN**.
 
-Built for GloveUp! 0.3.0 (Steam build of 28 Nov 2026).
+Built for the GloveUp! **test** branch (Steam: GloveUp! → Properties → Betas → `test`; the game still shows version 0.3.0).
+
+> **This build is only for the test branch.** On the regular branch use SweetSweatUp v5.1 from the `main` branch of this repository. The mod carries a copy of the boxer animation blueprint, so a build for the other branch breaks new animations (hook charging) and boxers may T-pose.
 
 ## What it does
 
@@ -25,7 +27,7 @@ See [INSTALL.txt](INSTALL.txt). No UE4SS or other loaders are needed.
 
 ## Compatibility
 
-- Works on the vanilla game and together with the blood mod pack.
+- Works on the vanilla test branch. Other mods built for the regular branch (including the blood mod pack) replace the new boxer logic or animations and may break the test branch features.
 - Mods that change boxer animations may conflict with it — only one of them will work.
 
 ## Game updates — important
