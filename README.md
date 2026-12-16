@@ -1,4 +1,4 @@
-# SweetSweatUp v5.1
+# SweetSweatUp v5.2
 
 Procedural sweat for **GloveUp!**
 
@@ -18,6 +18,15 @@ Boxers sweat with real drops instead of only a shiny skin:
 - Sweat shows in the knockout replay and in saved match replays.
 
 The amount of sweat follows the game's own sweat level: boxers start the fight dry and get wetter as it goes on.
+
+## SweetSweatUp - MORE Sweat
+
+Want soaked fighters? Get the **SweetSweatUp - MORE Sweat** archive. It has three folders: **Regular** (the usual mod) and two stronger levels:
+
+- **More** — boxers get wet sooner and hit full sweat faster, with about twice as many drops. More of them run down, and the whole body sweats, not only the sweatiest spots.
+- **Waterfall** — boxers are soaked from the first round, with dense drops and streams all over the body.
+
+Install the files from **only one** folder. They use the same file names, so to switch levels just replace them with the files from another folder.
 
 ## Install
 
