@@ -1,6 +1,6 @@
-# SweetSweatUp v5.1.1-test-build
+# SweetSweatUp v5.2.1-test-build
 
-Procedural sweat for **GloveUp!** by **doGlarseN**.
+Procedural sweat for **GloveUp!**
 
 Built for the GloveUp! **test** branch (Steam: GloveUp! → Properties → Betas → `test`; the game still shows version 0.3.0).
 
@@ -21,6 +21,15 @@ Boxers sweat with real drops instead of only a shiny skin:
 
 The amount of sweat follows the game's own sweat level: boxers start the fight dry and get wetter as it goes on.
 
+## SweetSweatUp - MORE Sweat
+
+Want soaked fighters? Get the **SweetSweatUp - MORE Sweat** archive. It has three folders: **Regular** (the usual mod) and two stronger levels:
+
+- **More** — boxers get wet sooner and hit full sweat faster, with about twice as many drops. More of them run down, and the whole body sweats, not only the sweatiest spots.
+- **Waterfall** — boxers are soaked from the first round, with dense drops and streams all over the body.
+
+Install the files from **only one** folder. They use the same file names, so to switch levels just replace them with the files from another folder.
+
 ## Install
 
 See [INSTALL.txt](INSTALL.txt). No UE4SS or other loaders are needed.
@@ -40,4 +49,4 @@ About 0.15 ms of GPU time per frame for all sweat on both boxers (RX 6750 GRE, 1
 
 ## Credits
 
-Thanks to **dolphszn** — the blood mod pack inspired this mod, and the idea to wipe the face after the break comes from there too.
+Thanks to **dolphszn** — the blood mod pack inspired this mod.
