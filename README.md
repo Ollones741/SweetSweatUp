@@ -1,6 +1,6 @@
 # SweetSweatUp v5.1
 
-Procedural sweat for **GloveUp!** by **doGlarseN**.
+Procedural sweat for **GloveUp!**
 
 Built for GloveUp! 0.3.0 (Steam build of 28 Nov 2026).
 
@@ -38,4 +38,4 @@ About 0.15 ms of GPU time per frame for all sweat on both boxers (RX 6750 GRE, 1
 
 ## Credits
 
-Thanks to **dolphszn** — the blood mod pack inspired this mod, and the idea to wipe the face after the break comes from there too.
+Thanks to **dolphszn** — the blood mod pack inspired this mod.
