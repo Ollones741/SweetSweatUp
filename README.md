@@ -1,4 +1,4 @@
-# SweetSweatUp v5.2
+# SweetSweatUp v5.2.2
 
 Procedural sweat for **GloveUp!**
 
