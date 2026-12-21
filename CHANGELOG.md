@@ -1,0 +1,28 @@
+# Changelog
+
+## v5.3
+
+Built for GloveUp! 0.3.0 (Steam build of 17 Dec 2026).
+
+**Regular**
+- Sweat now reads from the normal fight camera. Before, far-away drops shrank to 1–2 pixels and blurred into nothing, so a soaked boxer looked almost the same as a dry one. Distant drops are now drawn a bit larger; up close nothing changed.
+- Wet sheen: seen from a distance, the skin gets a wet shine that grows with the amount of sweat.
+
+**More / Waterfall**
+- Reworked to match the original idea: the same number of standing drops as Regular, but many more drops running down (about ×1.5 in More, ×2.2 in Waterfall) and shinier skin, also up close.
+- Before, these levels used smaller, denser drops — at fight-camera distance most of them disappeared, and the ones you could see mostly just stood still.
+
+## v5.2.2
+- SweetSweatUp - MORE Sweat rebuilt for the game update of 17 Dec 2026.
+
+## v5.2.1-test-build
+- SweetSweatUp - MORE Sweat for the Steam test branch.
+
+## v5.2
+- SweetSweatUp - MORE Sweat: one archive with three levels — Regular, More and Waterfall.
+
+## v5.1.1-test-build
+- Build for the Steam test branch.
+
+## v5.1
+- First public release.
