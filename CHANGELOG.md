@@ -5,7 +5,8 @@
 Built for GloveUp! 0.3.0 (Steam build of 17 Dec 2026).
 
 - Fixed grey boxers when the game runs in DirectX 11 mode or on graphics cards without Shader Model 6.
-- SweetSweatUp - MORE Sweat: fixed the archive for Linux. Some archive tools didn't create the Regular / More / Waterfall folders, and the mod didn't load.
+- One archive instead of two: SweetSweatUp now has all three levels inside — Regular, More and Waterfall. The separate "MORE Sweat" archive is gone.
+- Fixed the archive for Linux. Some archive tools didn't create the folders, and the mod didn't load.
 
 ## v5.3
 

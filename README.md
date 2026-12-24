@@ -1,42 +1,50 @@
 # SweetSweatUp v5.3.1
 
-Procedural sweat for **GloveUp!**
+Procedural sweat for **GloveUp!** Boxers sweat with real drops instead of only a shiny skin.
 
 Built for GloveUp! 0.3.0 (Steam build of 17 Dec 2026). What changed between versions: [CHANGELOG.md](CHANGELOG.md).
 
-## What it does
+**[Download the latest version](https://github.com/Ollones741/SweetSweatUp/releases/latest)**
 
-Boxers sweat with real drops instead of only a shiny skin:
+## Pick your sweat level
 
-- Drops bead up and grow as the fight goes on, mostly on the forehead, temples, chest, back and shoulders.
-- Heavy drops break loose and run down the skin in small jerks, leaving a wet trail and tiny beads behind, and wiping the drops in their path.
-- Near maximum sweat the beads merge and more sweat runs off in streams, like a really soaked fighter.
-- Drops act like water: they refract the skin under them, reflect the scene and catch a highlight. All sizes are real-world: 1–6 mm drops.
-- Sweat reads from the normal fight camera too: far-away drops don't shrink into invisible dots, and the skin gets a wet sheen that grows with the amount of sweat.
-- Drops always run down with gravity; on skin turned sideways they fade instead of sliding the wrong way.
-- Eyes, eyebrows, eyeliner, lips and teeth stay dry.
-- The face gets wiped at the end of the break between rounds (also when the break is skipped), then sweat slowly comes back during the round.
-- Sweat shows in the knockout replay and in saved match replays.
+There is one archive with three folders. Install the files from **only one** of them:
 
-The amount of sweat follows the game's own sweat level: boxers start the fight dry and get wetter as it goes on.
-
-## SweetSweatUp - MORE Sweat
-
-The mod comes as one archive, **SweetSweatUp - MORE Sweat**, with three folders: **Regular** (the usual sweat) and two stronger levels for soaked fighters:
-
-- **More** — boxers get wet sooner and hit full sweat faster. Many more drops run down, the skin is shinier, and the whole body sweats, not only the sweatiest spots.
-- **Waterfall** — boxers are soaked from the first round: streams all over the body and glossy wet skin.
-
-Install the files from **only one** folder. They use the same file names, so to switch levels just replace them with the files from another folder.
+| Folder | What you get |
+|---|---|
+| **Regular** | Boxers start the fight dry and get wetter as it goes on. The recommended look. |
+| **More** | Wet sooner, more running drops, shinier skin, and the whole body sweats. |
+| **Waterfall** | Soaked from the first round: streams all over the body and glossy wet skin. |
 
 ## Install
 
-See [INSTALL.txt](INSTALL.txt). No UE4SS or other loaders are needed.
+1. Open `...\steamapps\common\GloveUp!\GloveUp\Content\Paks\` and create a folder named `~mods` if you don't have one.
+2. Copy the three files from the folder you picked into `~mods`: `SweatDrops_P.pak`, `SweatDrops_P.ucas` and `SweatDrops_P.utoc`.
+
+To switch levels, replace them with the files from another folder. To uninstall, delete the three files. No UE4SS or other loaders are needed.
+
+## What it does
+
+- Drops bead up and grow during the fight, mostly on the forehead, temples, chest, back and shoulders.
+- Heavy drops break loose and run down the skin, leaving a wet trail and wiping the drops in their path.
+- Near maximum sweat the drops merge and run off in streams.
+- Drops act like water: they refract the skin under them, reflect the scene and catch the light.
+- Sweat reads from the normal fight camera too, and the skin gets a wet sheen that grows with the amount of sweat.
+- Eyes, eyebrows, eyeliner, lips and teeth stay dry.
+- The face gets wiped at the end of the break between rounds, then sweat slowly comes back.
+- Sweat shows in the knockout replay and in saved match replays.
+
+## Not seeing any sweat?
+
+- Look during a fight: there is no sweat in the menus.
+- With Regular, give it some time. The amount of sweat follows the game's own sweat level, so keep **Sweat** turned on in the game's Settings.
+- Check that all three files are in `~mods` and are named exactly as above.
 
 ## Compatibility
 
 - Works on the vanilla game and together with the blood mod pack.
 - Mods that change boxer animations may conflict with it — only one of them will work.
+- Works in both DirectX 12 and DirectX 11 modes.
 
 ## Game updates — important
 

@@ -1,7 +1,7 @@
-SweetSweatUp - MORE Sweat — install
+SweetSweatUp — install
 
 The archive has three folders, pick ONE:
-   Regular   — the usual SweetSweatUp
+   Regular   — starts dry, gets wetter during the fight (recommended)
    More      — more sweat: wet sooner, more running drops, shinier skin
    Waterfall — soaked from the first round, streams all over the body, glossy skin
 
