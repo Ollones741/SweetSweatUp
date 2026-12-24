@@ -22,7 +22,7 @@ The amount of sweat follows the game's own sweat level: boxers start the fight d
 
 ## SweetSweatUp - MORE Sweat
 
-Want soaked fighters? Get the **SweetSweatUp - MORE Sweat** archive. It has three folders: **Regular** (the usual mod) and two stronger levels:
+The mod comes as one archive, **SweetSweatUp - MORE Sweat**, with three folders: **Regular** (the usual sweat) and two stronger levels for soaked fighters:
 
 - **More** — boxers get wet sooner and hit full sweat faster. Many more drops run down, the skin is shinier, and the whole body sweats, not only the sweatiest spots.
 - **Waterfall** — boxers are soaked from the first round: streams all over the body and glossy wet skin.

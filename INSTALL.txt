@@ -1,9 +1,16 @@
-SweetSweatUp — install
+SweetSweatUp - MORE Sweat — install
 
-1. Put SweatDrops_P.pak, SweatDrops_P.ucas and SweatDrops_P.utoc into:
+The archive has three folders, pick ONE:
+   Regular   — the usual SweetSweatUp
+   More      — more sweat: wet sooner, more running drops, shinier skin
+   Waterfall — soaked from the first round, streams all over the body, glossy skin
+
+1. Put SweatDrops_P.pak, SweatDrops_P.ucas and SweatDrops_P.utoc from that
+   folder into:
    ...\steamapps\common\GloveUp!\GloveUp\Content\Paks\~mods\
 
 2. No ~mods folder? Create it: open the Paks folder, right-click ->
    New -> Folder, name it  ~mods  (with the tilde).
 
+To switch: replace the three files with the ones from another folder.
 Uninstall: delete the three files.
