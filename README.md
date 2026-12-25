@@ -1,27 +1,32 @@
-# SweetSweatUp v5.3.1
+# SweetSweatUp v5.4
 
 Procedural sweat for **GloveUp!** Boxers sweat with real drops instead of only a shiny skin.
 
-Built for GloveUp! 0.3.0 (Steam build of 17 Dec 2026). What changed between versions: [CHANGELOG.md](CHANGELOG.md).
+Built for GloveUp! 0.3.0 (25 Dec 2026 update, game build GU-AED48E2B232A248F7A0F9848). What changed between versions: [CHANGELOG.md](CHANGELOG.md).
 
 **[Download the latest version](https://github.com/Ollones741/SweetSweatUp/releases/latest)**
 
 ## Pick your sweat level
 
-There is one archive with three folders. Install the files from **only one** of them:
+You switch levels in the game itself, in **Main Menu > MODS**:
 
-| Folder | What you get |
+| Enabled in the MODS menu | What you get |
 |---|---|
-| **Regular** | Boxers start the fight dry and get wetter as it goes on. The recommended look. |
-| **More** | Wet sooner, more running drops, shinier skin, and the whole body sweats. |
-| **Waterfall** | Soaked from the first round: streams all over the body and glossy wet skin. |
+| **Main** | Boxers start the fight dry and get wetter as it goes on. The recommended look. |
+| **Main + More** | Wet sooner, more running drops, shinier skin, and the whole body sweats. |
+| **Main + Waterfall** | Soaked from the first round: streams all over the body and glossy wet skin. |
+
+**Keep Main enabled.** It is the mod itself. More and Waterfall only change its settings and do nothing without it. If both are enabled, you get Waterfall.
 
 ## Install
 
-1. Open `...\steamapps\common\GloveUp!\GloveUp\Content\Paks\` and create a folder named `~mods` if you don't have one.
-2. Copy the three files from the folder you picked into `~mods`: `SweatDrops_P.pak`, `SweatDrops_P.ucas` and `SweatDrops_P.utoc`.
+1. Close the game. If you have an older version, delete its files first: everything that starts with `SweatDrops_` in `GloveUp\Content\Paks\~mods` and in `GloveUp\DisabledMods\Content\Paks\~mods`.
+2. Unzip the archive and copy the `GloveUp` folder from it into the game's folder, `...\steamapps\common\GloveUp!\`. It already has a folder with this name, so agree to merge them. No game files are replaced.
+3. Start the game and open **Main Menu > MODS**. You should see `SweetSweatUp: Main` enabled, and `SweetSweatUp: More` and `SweetSweatUp: Waterfall` disabled.
 
-To switch levels, replace them with the files from another folder. To uninstall, delete the three files. No UE4SS or other loaders are needed.
+To change the level, enable or disable More or Waterfall in that menu and restart the game.
+
+To uninstall, close the game and delete all `SweatDrops_` files from both folders in step 1. No UE4SS or other loaders are needed.
 
 ## What it does
 
@@ -37,18 +42,19 @@ To switch levels, replace them with the files from another folder. To uninstall,
 ## Not seeing any sweat?
 
 - Look during a fight: there is no sweat in the menus.
-- With Regular, give it some time. The amount of sweat follows the game's own sweat level, so keep **Sweat** turned on in the game's Settings.
-- Check that all three files are in `~mods` and are named exactly as above.
+- With only Main enabled, give it some time. The amount of sweat follows the game's own sweat level, so keep **Sweat** turned on in the game's Settings.
+- Check that `SweetSweatUp: Main` is enabled in **Main Menu > MODS**.
+- Not in the list? Then the files are in the wrong place: `SweatDrops_P.pak` should be in `GloveUp\Content\Paks\~mods`.
 
 ## Compatibility
 
-- Works on the vanilla game and together with the blood mod pack.
+- Works on the vanilla game and together with the blood mod pack, as long as both are made for the same game build.
 - Mods that change boxer animations may conflict with it — only one of them will work.
 - Works in both DirectX 12 and DirectX 11 modes.
 
 ## Game updates — important
 
-The mod is made for one game version. After a game update, **remove the mod** until a new version is out — an old version can break new animations.
+The mod is made for one game version. After a game update, **remove the mod** or disable Main in the MODS menu until a new version is out — an old version can break new animations. The game's MODS menu shows when the mod is outdated.
 
 ## Performance
 

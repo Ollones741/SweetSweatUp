@@ -1,5 +1,15 @@
 # Changelog
 
+## v5.4
+
+Built for GloveUp! 0.3.0 (25 Dec 2026 update, game build GU-AED48E2B232A248F7A0F9848).
+
+- Rebuilt for the game update of 25 Dec 2026. Older versions don't work with it: delete their files before you install this one.
+- Switch sweat levels in the game: More and Waterfall are now add-ons that you enable in Main Menu > MODS, no more swapping files. The change takes effect after a restart.
+- "Regular" is now called "Main". It is the mod itself, so keep it enabled with any level.
+- New archive layout: one GloveUp folder that you copy into the game's folder.
+- The MODS menu shows the mod's name and whether it matches your version of the game.
+
 ## v5.3.1
 
 Built for GloveUp! 0.3.0 (Steam build of 17 Dec 2026).

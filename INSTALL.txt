@@ -1,16 +1,24 @@
-SweetSweatUp — install
+SweetSweatUp - install
 
-The archive has three folders, pick ONE:
-   Regular   — starts dry, gets wetter during the fight (recommended)
-   More      — more sweat: wet sooner, more running drops, shinier skin
-   Waterfall — soaked from the first round, streams all over the body, glossy skin
+1. Close the game. If you have an older version, delete its files first:
+   everything that starts with SweatDrops_ in
+      ...\steamapps\common\GloveUp!\GloveUp\Content\Paks\~mods\
+      ...\steamapps\common\GloveUp!\GloveUp\DisabledMods\Content\Paks\~mods\
 
-1. Put SweatDrops_P.pak, SweatDrops_P.ucas and SweatDrops_P.utoc from that
-   folder into:
-   ...\steamapps\common\GloveUp!\GloveUp\Content\Paks\~mods\
+2. Copy the GloveUp folder from this archive into
+      ...\steamapps\common\GloveUp!\
+   There is already a folder with this name, agree to merge them.
+   No game files are replaced.
 
-2. No ~mods folder? Create it: open the Paks folder, right-click ->
-   New -> Folder, name it  ~mods  (with the tilde).
+3. Start the game and open Main Menu > MODS.
+   SweetSweatUp: Main should be enabled.
 
-To switch: replace the three files with the ones from another folder.
-Uninstall: delete the three files.
+Sweat level - enable or disable in Main Menu > MODS, then restart the game:
+   Main               starts dry, gets wetter during the fight (recommended)
+   Main + More        wet sooner, more running drops, shinier skin
+   Main + Waterfall   soaked from the first round, streams all over the body
+
+Keep Main enabled: More and Waterfall do nothing without it.
+
+Uninstall: close the game and delete all SweatDrops_ files from both folders
+in step 1.
