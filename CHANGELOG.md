@@ -1,5 +1,11 @@
 # Changelog
 
+## v5.4.1
+
+Built for GloveUp! 0.3.0 (25 Dec 2026 update, game build GU-CB5C4AFD7CBC3470A70A0A67).
+
+- Rebuilt for the game update of 25 Dec 2026. The mod itself has not changed.
+
 ## v5.4
 
 Built for GloveUp! 0.3.0 (25 Dec 2026 update, game build GU-AED48E2B232A248F7A0F9848).

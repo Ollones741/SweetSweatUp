@@ -1,8 +1,8 @@
-# SweetSweatUp v5.4
+# SweetSweatUp v5.4.1
 
 Procedural sweat for **GloveUp!** Boxers sweat with real drops instead of only a shiny skin.
 
-Built for GloveUp! 0.3.0 (25 Dec 2026 update, game build GU-AED48E2B232A248F7A0F9848). What changed between versions: [CHANGELOG.md](CHANGELOG.md).
+Built for GloveUp! 0.3.0 (25 Dec 2026 update, game build GU-CB5C4AFD7CBC3470A70A0A67). What changed between versions: [CHANGELOG.md](CHANGELOG.md).
 
 **[Download the latest version](https://github.com/Ollones741/SweetSweatUp/releases/latest)**
 
