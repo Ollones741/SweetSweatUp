@@ -1,5 +1,16 @@
 # Changelog
 
+## v5.5
+
+Built for GloveUp! 0.3.0 (25 Dec 2026 update, game build GU-CB5C4AFD7CBC3470A70A0A67).
+
+- Clothes get wet now: dark patches spread from the neckline, armpits, back and waistband during the fight. The pattern is different for every boxer in every fight.
+- More and Waterfall soak the clothes sooner, just like the skin.
+- Drops look more like water: they have more volume, and their shading follows the light on the body.
+- Running drops leave a natural trail: it wanders a little, gets thinner towards the top and breaks up as it dries.
+- Drops keep their shape on bent arms and a twisted torso, and hang down instead of lying sideways.
+- Fixed flickering on the chest.
+
 ## v5.4.1
 
 Built for GloveUp! 0.3.0 (25 Dec 2026 update, game build GU-CB5C4AFD7CBC3470A70A0A67).

@@ -1,4 +1,4 @@
-# SweetSweatUp v5.4.1
+# SweetSweatUp v5.5
 
 Procedural sweat for **GloveUp!** Boxers sweat with real drops instead of only a shiny skin.
 
@@ -12,9 +12,9 @@ You switch levels in the game itself, in **Main Menu > MODS**:
 
 | Enabled in the MODS menu | What you get |
 |---|---|
-| **Main** | Boxers start the fight dry and get wetter as it goes on. The recommended look. |
-| **Main + More** | Wet sooner, more running drops, shinier skin, and the whole body sweats. |
-| **Main + Waterfall** | Soaked from the first round: streams all over the body and glossy wet skin. |
+| **Main** | Boxers start the fight dry and get wetter as it goes on. Clothes soak through by the later rounds. The recommended look. |
+| **Main + More** | Wet sooner, more running drops, shinier skin, and the whole body sweats. Clothes get wet earlier. |
+| **Main + Waterfall** | Soaked from the first round: streams all over the body, glossy wet skin and wet clothes. |
 
 **Keep Main enabled.** It is the mod itself. More and Waterfall only change its settings and do nothing without it. If both are enabled, you get Waterfall.
 
@@ -33,8 +33,9 @@ To uninstall, close the game and delete all `SweatDrops_` files from both folder
 - Drops bead up and grow during the fight, mostly on the forehead, temples, chest, back and shoulders.
 - Heavy drops break loose and run down the skin, leaving a wet trail and wiping the drops in their path.
 - Near maximum sweat the drops merge and run off in streams.
-- Drops act like water: they refract the skin under them, reflect the scene and catch the light.
+- Drops act like water: they refract the skin under them, reflect the scene and catch the light. Their shading follows the light on the body.
 - Sweat reads from the normal fight camera too, and the skin gets a wet sheen that grows with the amount of sweat.
+- Clothes get wet: dark patches spread from the neckline, armpits, back and waistband. Every boxer gets a different pattern in every fight.
 - Eyes, eyebrows, eyeliner, lips and teeth stay dry.
 - The face gets wiped at the end of the break between rounds, then sweat slowly comes back.
 - Sweat shows in the knockout replay and in saved match replays.
@@ -58,7 +59,7 @@ The mod is made for one game version. After a game update, **remove the mod** or
 
 ## Performance
 
-About 0.15 ms of GPU time per frame for all sweat on both boxers (RX 6750 GRE, 1080p). No hitch when sweat first shows up.
+In v5.4 the sweat on both boxers took about 0.15 ms of GPU time per frame (RX 6750 GRE, 1080p). v5.5 also draws wet clothes and more detailed drops, so it costs somewhat more. No hitch when sweat first shows up.
 
 ## Credits
 
