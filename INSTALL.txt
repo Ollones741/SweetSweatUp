@@ -18,7 +18,10 @@ Sweat level - enable or disable in Main Menu > MODS, then restart the game:
    Main + More        wet sooner, more running drops, shinier skin
    Main + Waterfall   soaked from the first round, streams all over the body
 
-Keep Main enabled: More and Waterfall do nothing without it.
+Optional, works with any level:
+   Saliva             spit from solid head shots, drool when a boxer is worn down
+
+Keep Main enabled: the other items do nothing without it.
 
 Uninstall: close the game and delete all SweatDrops_ files from both folders
 in step 1.

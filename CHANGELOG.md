@@ -1,5 +1,14 @@
 # Changelog
 
+## v5.6
+
+Built for GloveUp! 0.3.0 (25 Dec 2026 update, game build GU-CB5C4AFD7CBC3470A70A0A67).
+
+- New optional add-on: SweetSweatUp: Saliva. Spit flies from solid head shots, and worn-down boxers drool. It works with any sweat level and is off by default: enable it in Main Menu > MODS.
+- Beaten boxers shed tears: they run down the cheeks after heavy head shots and when head health gets low.
+- Clothes start to get wet earlier in the fight.
+- Sweat and tears follow the swelling on the face instead of disappearing under it.
+
 ## v5.5
 
 Built for GloveUp! 0.3.0 (25 Dec 2026 update, game build GU-CB5C4AFD7CBC3470A70A0A67).
